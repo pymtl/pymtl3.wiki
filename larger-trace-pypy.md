@@ -1,0 +1,1 @@
+python ../../rpython/bin/rpython --translation-jit_opencoder_model big -Ojit targetpypystandalone

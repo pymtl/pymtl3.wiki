@@ -15,14 +15,15 @@ This twister implies the following:
       def __init__( s ):
         s.in_ = InVPort(...)
         s.out = OutVPort(...)
+        
         @s.update
         def up_ctrl_illegal():
           s.in_ = 123
     
     top = Top()
 
-"This makes assignments to a variable declared as an input port illegal":
+**"This makes assignments to a variable declared as an input port illegal":**
 - It is illegal if up_ctrl_illegal in top.ctrl writes s.in_ (which is essentially top.ctrl.in).
 
-"This makes procedural or continuous assignments to a variable connected to the output port of an instance illegal."
+**"This makes procedural or continuous assignments to a variable connected to the output port of an instance illegal."**
 - It is illegal if up_illegal in top writes s.ctrl.out

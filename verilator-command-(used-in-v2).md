@@ -1,0 +1,1 @@
+`verilator -cc X.v -top-module GcdUnitRTL_0x4d0fc71ead8d3d9e --Mdir Xdir -O3  -Wno-UNOPTFLAT --unroll-count 1000000 --unroll-stmts 1000000 --assert --trace`

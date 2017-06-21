@@ -19,12 +19,12 @@ ComponentLevel2: read/write/calls with slicing/nesting, U-RD/WR expl/impl constr
 
 + 1> tag names and collect
 + 1> enumerate collected objects:
-  + 2> process update blocks, figure out what connectables each update block reads/writes
+  + _2> process update blocks, figure out what connectables each update block reads/writes_
   + 1> collect update blocks and constraints
-  + 2> collect metadata
-+ 2> tag name and collect once more
-+ 2> check multi-writer, port type
-+ 2> process impl/expl constraints using the metadata
+  + _2> collect metadata_
++ _2> tag name and collect once more_
++ _2> check multi-writer, port type_
++ _2> process impl/expl constraints using the metadata_
 
 + 1> schedule update blocks
 + 1> generate tick function
@@ -35,16 +35,16 @@ ComponentLevel3: nets
 
 + 1> tag name and collect
 + 1> enumerate collected objects and 
-  + 2> process update blocks, figure out what connectables each update block reads/writes
+  + _2> process update blocks, figure out what connectables each update block reads/writes_
   + 1> collect update blocks and constraints
-  + 2> collect metadata of update blocks
-  + 3> collect nets
-+ 2> tag names and collect once more
-+ 2> check multi-writer, port type
-+ 3> resolve nets
-+ 3> check nets
-+ 3> generate net update blocks
-+ 2> process impl/expl constraints using the metadata
+  + _2> collect metadata of update blocks_
+  + **3> collect nets**
++ _2> tag names and collect once more_
++ _2> check multi-writer, port type_
++ **3> resolve nets**
++ **3> check nets**
++ **3> generate net update blocks**
++ _2> process impl/expl constraints using the metadata_
 
 + 1> schedule update blocks
 + 1> generate tick function

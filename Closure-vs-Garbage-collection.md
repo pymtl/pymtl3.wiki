@@ -1,0 +1,3 @@
+The way we implement update block in component s, is to fold all local variables in __init__ into the closure of update block free function, instead of passing them as arguments.
+
+The problem is that block.func_closure will contain a cell object that points to s, and this prevents garbage collection from collecting s. It seems like the purpose of closure is to prevent garbage collection, so now I don't have a good way to totally delete the object upon API call to free up memory ...

@@ -1,7 +1,0 @@
-1. For the same Python class, how to manage different instances constructed with different parameters? PyMTL's solution appends the hash value of parameters to the class name. Adapting it to Mamba requires some enhanced mechanism to deal with pass-modified model. Another potential solution is to generate parameterizable module but this only works for simple arguments
-
-2. How much of multi-dimension array does SV/V support exactly? Need to read the "SV for Design" book further.
-
-3. Interface vs. PortBundle. I think the difference between a port bundle and an interface is that a port bundle is barely a collection of low-level ports, but an interface is a high-level object that can be connected to another interface with interface coercion. Currently, connecting an interface to its inverse recursively connects all nested ports. However, connecting 
-
-4. How to translate a Python-object data struct without metaclass hack of PyMTL? PyMTL takes a specification of data struct from programmer, but flatten it into a long bit-struct during translation. Currently I think it might be appropriate to instantiate this data struct class and then translate based on the object's type and such (just like what I need to fix the data struct support for better performance).
